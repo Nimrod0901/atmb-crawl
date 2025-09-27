@@ -1,0 +1,20 @@
+[crawl]
+# Performance settings (adjust based on your system and API limits)
+state_concurrency = 4          # Number of states to crawl simultaneously
+detail_concurrency = 8         # Concurrent requests for mailbox details
+smarty_concurrency = 12        # Concurrent Smarty API lookups
+
+# Crawling scope (uncomment to limit scope)
+# states = ["california", "new-york"]     # Specific states only
+# max_mailboxes = 100                     # Limit mailboxes per state (for testing)
+
+# Network behavior
+delay_ms = 50                  # Delay between requests (milliseconds)
+
+# Output location
+out = "result/mailboxes.csv"   # Where to save results
+
+[smarty]
+# Smarty API credentials in format: "ID1=TOKEN1,ID2=TOKEN2,..."
+credentials = "YOUR_API_ID1=YOUR_API_TOKEN1,YOUR_API_ID2=YOUR_API_TOKEN2"
+
